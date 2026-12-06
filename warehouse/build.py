@@ -142,7 +142,7 @@ def wheel(i, j, z, r, t):
             f'<circle r="{r * 0.42:.1f}" fill="{t["hub"]}"/></g>')
 
 
-def floor_text(text, i, j, t, size=11, spacing=1.5):
+def floor_text(text, i, j, t, size=12.5, spacing=1.5):
     x, y = P(i, j)
     return (f'<text transform="matrix(.88,.44,-.88,.44,{x:.1f},{y:.1f})" font-family="{MONO}" font-size="{size}" '
             f'letter-spacing="{spacing}" fill="{t["floor_text"]}">{text}</text>')
@@ -228,7 +228,7 @@ def today_marker(t, s):
     x, y = P(wi, d["weekday"], z + 12)
     return (f'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.8s" repeatCount="indefinite"/>'
             f'<polygon points="{x - 5:.1f},{y - 8:.1f} {x + 5:.1f},{y - 8:.1f} {x:.1f},{y:.1f}" fill="{t["accent"]}"/>'
-            f'<text x="{x + 10:.1f}" y="{y - 5:.1f}" font-family="{MONO}" font-size="12" fill="{t["accent"]}">today</text></g>')
+            f'<text x="{x + 10:.1f}" y="{y - 5:.1f}" font-family="{MONO}" font-size="14.5" fill="{t["accent"]}">today</text></g>')
 
 
 def forklift(t):
@@ -279,7 +279,7 @@ def truck(t):
 
 
 def headline(t):
-    x, y, size = 56, 566, 18
+    x, y, size = 56, 562, 20
     cycle = 5.5 * len(HEADLINES)
     typing, erase = 1.5 / cycle, 0.3 / cycle
     out = []
@@ -327,10 +327,10 @@ def captions(t, s):
     lines.append(f'Weekend share: {n(str(s["weekend"]) + "%")}. Agents have no weekends.')
     out = []
     for k, line in enumerate(lines):
-        out.append(f'<text x="{W - 56}" y="{66 + k * 27}" text-anchor="end" font-family="{MONO}" font-size="15" fill="{t["muted"]}">{line}</text>')
-    out.append(f'<text x="54" y="646" font-family="{SANS}" font-size="78" font-weight="800" letter-spacing="-2" fill="{t["text"]}">{compact(s["total"])}</text>')
-    out.append(f'<text x="56" y="676" font-family="{SANS}" font-size="17" fill="{t["text"]}">contributions in the last 12 months</text>')
-    out.append(f'<text x="56" y="701" font-family="{MONO}" font-size="13" fill="{t["muted"]}">One stack is one day. More commits, more crates.</text>')
+        out.append(f'<text x="{W - 56}" y="{68 + k * 31}" text-anchor="end" font-family="{MONO}" font-size="17.5" fill="{t["muted"]}">{line}</text>')
+    out.append(f'<text x="54" y="644" font-family="{SANS}" font-size="78" font-weight="800" letter-spacing="-2" fill="{t["text"]}">{compact(s["total"])}</text>')
+    out.append(f'<text x="56" y="676" font-family="{SANS}" font-size="19" fill="{t["text"]}">contributions in the last 12 months</text>')
+    out.append(f'<text x="56" y="704" font-family="{MONO}" font-size="15" fill="{t["muted"]}">One stack is one day. More commits, more crates.</text>')
     return "".join(out)
 
 
@@ -339,7 +339,7 @@ def render(theme, s):
     peak_day = datetime.date.fromisoformat(s["peak"]["date"])
     title = (f'{s["total"]} GitHub contributions in the last 12 months, drawn as a warehouse. One stack of crates is one day. '
              f'Peak day: {s["peak"]["contributionCount"]} on {peak_day.strftime("%b")} {peak_day.day}.')
-    style = ("@keyframes drop{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)}}"
+    style = ("@keyframes drop{from{opacity:.3;transform:translateY(-14px)}to{opacity:1;transform:translateY(0)}}"
              ".wk{animation:drop .6s cubic-bezier(.2,.8,.2,1) both}"
              "@media (prefers-reduced-motion:reduce){.wk{animation:none}}")
     return (
