@@ -5,5 +5,5 @@
 
 I am Iliya, co-founder and CEO of [Juma Labs](https://jumalabs.ai), a European AI lab. Our engineers build software and AI agents inside companies that make, move or trade physical goods.
 
-- I write at [blog.iliya.ai](https://blog.iliya.ai) and on [LinkedIn](https://www.linkedin.com/in/iliya-valchanov).
+- I write on [iliya.ai](https://iliya.ai) and on [LinkedIn](https://www.linkedin.com/in/iliya-valchanov).
 - Do you run a factory, a warehouse or a trading company? [Talk to us](https://jumaops.com).
