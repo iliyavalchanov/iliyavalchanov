@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/warehouse-dark.svg">
-  <img src="assets/warehouse-light.svg" width="100%" alt="My GitHub contributions of the last 12 months, drawn as a warehouse. One stack of crates is one day. A forklift carries the crates to a truck.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/yard-dark.svg">
+  <img src="assets/yard-light.svg" width="100%" alt="My GitHub contributions of the last 12 months, drawn as a warehouse. One stack of crates is one day. A forklift carries the crates to a truck.">
 </picture>
 
 I am Iliya, co-founder and CEO of [Juma Labs](https://jumalabs.ai), a European AI lab. Our engineers build software and AI agents inside companies that make, move or trade physical goods.

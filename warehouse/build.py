@@ -375,7 +375,7 @@ def main():
     s = summarize(cc)
     os.makedirs(args.out, exist_ok=True)
     for theme in THEMES:
-        path = os.path.join(args.out, f"warehouse-{theme}.svg")
+        path = os.path.join(args.out, f"yard-{theme}.svg")
         with open(path, "w", encoding="utf8") as f:
             f.write(render(theme, s))
         print(f"{path}: {s['total']} contributions, {os.path.getsize(path) // 1024} KB")
